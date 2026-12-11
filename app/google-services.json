@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962392433502",
+    "project_id": "codelab-395e7",
+    "storage_bucket": "codelab-395e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962392433502:android:ac6cd424dcb3c3da1665cf",
+        "android_client_info": {
+          "package_name": "com.example.codelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpkXDb7meD2D28uktfxsitECjRgGCP7wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
